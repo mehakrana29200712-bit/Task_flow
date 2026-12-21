@@ -241,11 +241,14 @@ npm run dev
 
 ## 13. Screenshots
 
-> Add screenshots of your running application here after starting the frontend and backend servers:
-> - Login & Registration Pages: `[Add screenshot]`
-> - Dashboard Overview & Stats Cards: `[Add screenshot]`
-> - All Tasks Page with Filters: `[Add screenshot]`
-> - Create / Edit Task Modal: `[Add screenshot]`
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard.png)
+
+### All Tasks & Filters
+![All Tasks Page](screenshots/all-tasks.png)
+
+### Create / Edit Task Modal
+![Create New Task Modal](screenshots/create-task-modal.jpg)
 
 ---
 
